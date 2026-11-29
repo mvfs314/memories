@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f871f982a0a329be",
+        "id": "f347695fd085c8e5",
         "type": "tabs",
         "children": [
           {
-            "id": "7b174b0d41510bb4",
+            "id": "471b5f43c2c71960",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -181,8 +181,10 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "7b174b0d41510bb4",
+  "active": "471b5f43c2c71960",
   "lastOpenFiles": [
+    "content/jogo.zip",
+    "content/09 - Desenvolvimento.zip",
     "index.md"
   ]
 }
