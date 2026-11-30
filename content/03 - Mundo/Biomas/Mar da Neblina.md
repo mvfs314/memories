@@ -1,6 +1,10 @@
 ---
 title: ☁️ Mar da Neblina
 ---
+> [!info] Bioma 10 de 16 na ordem da história
+> ⬅️ Anterior: [[Reino das Caixas de Papelão]]  
+> ➡️ Próximo: [[Festa junina]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -35,11 +39,13 @@ Mesmo nas regiões mais escuras e tempestuosas, o ambiente deve permanecer fant�
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 
@@ -79,11 +85,12 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 - Movimentação básica
 - [[Luva de remover pelos]]
 - [[Visão no escuro]]
-
 
 **Obtidas:**
 - [[Visão no escuro]]
@@ -109,7 +116,7 @@ Com a nova habilidade, o jogador retorna às regiões escuras e completa a explo
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -121,7 +128,6 @@ A definir.
 ### Interações
 
 A definir.
-
 
 ---
 
@@ -145,12 +151,15 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
@@ -162,4 +171,3 @@ A definir.
 ## 🎵 Referências Sonoras
 
 A definir.
-

@@ -1,6 +1,10 @@
 ---
 title: 🚚 Centro de distribuição de Sonhos
 ---
+> [!info] Bioma 4 de 16 na ordem da história
+> ⬅️ Anterior: [[Cidade das Portas fechadas]]  
+> ➡️ Próximo: [[Jardim dos peixes e penas]]
+
 ## 🥹 Tema emocional
 
 Depois de ver várias caixas indo embora, [[Miguel]] percebe que chegou o momento dele ao se encontrar com o [[Protagonista]].
@@ -17,15 +21,15 @@ Introduz a [[Caixa de papelão]] e ensina mecânicas simples de [[Exploração]]
 
 ### 🤖 Inimigos comuns
 
-
+A definir.
 
 ### 👹 Mini-chefe
 
-
+A definir.
 
 ### 💀 Chefe
 
-
+A definir.
 
 ---
 
@@ -43,7 +47,7 @@ Introduz a [[Caixa de papelão]] e ensina mecânicas simples de [[Exploração]]
 
 ## ⏭️ Motivação para a próxima área
 
-[[Miguel]] foge novamente e o [[Protagonista]] corre atrás dela; [[Xu]] e [[Karine]] passam por ele e fogem também.
+[[Miguel]] foge novamente e o [[Protagonista]] corre atrás dele; [[Xu]] e [[Karine]] passam por ele e fogem também.
 
 ---
 

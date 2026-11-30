@@ -1,166 +1,104 @@
 ---
 title: Memories
 ---
-Uma jornada pelas lembranças de três gatos que marcaram uma vida.
+> [!quote] Frase do projeto
+> "Algumas lembranças nunca desaparecem. Elas apenas esperam para serem encontradas."
 
----
+**Memories** é um metroidvania 2D focado em exploração, descoberta e memórias: uma jornada pelas lembranças de três gatos que marcaram uma vida.
 
-# 📖 O que é?
-
-**Memories** é um metroidvania 2D focado em exploração, descoberta e memórias.
-
-O jogador inicia sua jornada procurando seus três gatos desaparecidos. Durante a busca, encontra fotografias antigas que revelam momentos especiais vividos ao lado deles.
-
-Ao reunir essas fotos, o jogador reconstrói um álbum de memórias, desbloqueando momentos que estavam esquecidos e descobrindo a história por trás de cada lembrança.
+O jogador inicia sua jornada procurando seus três gatos desaparecidos. Durante a busca, encontra fotografias antigas que revelam momentos especiais vividos ao lado deles. Ao reunir essas fotos, reconstrói um álbum de memórias, desbloqueando momentos que estavam esquecidos e descobrindo a história por trás de cada lembrança.
 
 Algumas fotografias aparecem inicialmente embaçadas, revelando que ainda existem memórias a serem descobertas.
 
----
-
-# 🐈 Os Gatos
-
-Os três gatos possuem personalidades, histórias e habilidades únicas.
-
-## 🐆 Xu
-
-O primeiro gato encontrado pelo protagonista.
-
-- Personalidade: mais reservado e independente.
-- Papel: ataque.
-- Item: 🪄 Varinha de brinquedo.
-
-[[Xu]]
+> [!tip] Comece por aqui
+> - [[Pitch]]: o resumo do jogo em uma página
+> - [[Regras do Universo]]: o que pode e o que não pode acontecer neste mundo
 
 ---
 
-## 🐈 Karine
+## 🐈 Os gatos
 
-Uma gata que mostrou que por trás de uma fama difícil existia muito carinho.
+| | Gato | Personalidade | Papel | Item |
+|---|---|---|---|---|
+| 🐆 | [[Xu]] | Independente, curiosa e brincalhona | Ataque | 🗡️ [[Varinha]] |
+| 🐈 | [[Karine]] | Brincalhona e afetuosa | Defesa | 🛡️ [[Almofada]] |
+| 🐈‍⬛ | [[Miguel]] | Curioso e estratégico | Estratégia | 📦 [[Caixa de papelão]] |
 
-- Personalidade: brincalhona e afetuosa.
-- Papel: defesa.
-- Item: 🛏️ Almofada.
+- **Xu**: a primeira gata encontrada pelo protagonista.
+- **Karine**: uma gata que mostrou que por trás de uma fama difícil existia muito carinho.
+- **Miguel**: o último gato adotado, que encontrou um lar quando mais precisava.
 
-[[Karine]]
-
----
-
-## 🐈‍⬛ Miguel
-
-O último gato adotado, que encontrou um lar quando mais precisava.
-
-- Personalidade: curioso e estratégico.
-- Papel: estratégia.
-- Item: 📦 Caixa de papelão.
-
-[[Miguel]]
+E, claro, o [[Protagonista]].
 
 ---
 
-# 🌎 Mundo
+## 🌎 Mundo
 
-O mundo de Memories é formado por lugares construídos a partir das lembranças do protagonista.
+O mundo de Memories é formado por lugares construídos a partir das lembranças do protagonista. Cada bioma representa um momento vivido com os gatos, trazendo elementos, objetos e situações relacionadas às memórias guardadas.
 
-Cada bioma representa um momento vivido com os gatos, trazendo elementos, objetos e situações relacionadas às memórias guardadas.
+### Os 16 biomas
 
-## Biomas
+1. [[Quarto do protagonista]] *(início)*
+2. [[Quintal onde tudo começou]]
+3. [[Cidade das Portas fechadas]]
+4. [[Centro de distribuição de Sonhos]]
+5. [[Jardim dos peixes e penas]]
+6. [[Arquipélago dos Novelos]]
+7. [[Labirinto da Procura]]
+8. [[Casa de cabeça para baixo]]
+9. [[Reino das Caixas de Papelão]]
+10. [[Mar da Neblina]]
+11. [[Festa junina]]
+12. [[Vale dos sopros]]
+13. [[Limiar das janelas]] *(final falso)*
+14. [[Onde o amor criou raízes]] *(final real)*
+15. [[Árvore final]] *(fim)*
+16. 🖼️ [[O lugar onde o tempo guarda as memórias]] *(bioma central: o museu, acessível desde o início e fora da sequência)*
 
-- [[Jardim das Escolhas Perdidas]]
-- [[Vale dos sopros]]
-- [[Labirinto da Procura]]
-- [[Bosque dos Últimos Carinhos]]
-- [[Mirante das Estações]]
-- [[Caminho de Casa]]
-- [[Mar da Neblina]]
-- [[Casa de Cabeça para Baixo]]
-- [[Praça da Festa Eterna]]
-- [[Jardim das Borboletas e Penas]]
-- [[Reino dos Novelos]]
-- [[Fortaleza das Caixas]]
-
----
-
-# 📸 Memórias
-
-As memórias são descobertas através de fotografias espalhadas pelo mundo.
-
-Ao encontrar uma fotografia:
-
-- O álbum é atualizado.
-- A imagem é restaurada.
-- Uma lembrança é revelada.
-- O jogador conhece melhor a relação entre o protagonista e seus gatos.
-
-## Sistemas de Memória
-
-- [[Álbum de Fotografias]]
-- [[Fotos Embaçadas]]
-- [[Ecos]]
-- [[Clareza]]
+🗺️ **Mapas:** [[MapaNarrativa.canvas|Mapa da narrativa]] · [[MapaBiomas.canvas|Mapa dos biomas]]
 
 ---
 
-# 🎒 Gameplay
+## 📸 Memórias
 
-## Exploração
+As memórias são descobertas através de fotografias espalhadas pelo mundo. Ao encontrar uma fotografia:
 
-O jogador explora diferentes áreas utilizando habilidades obtidas através das memórias dos gatos.
+- o álbum é atualizado;
+- a imagem é restaurada;
+- uma lembrança é revelada;
+- o jogador conhece melhor a relação entre o protagonista e seus gatos.
 
-## Habilidades
-
-Cada gato ensina novas formas de interagir com o mundo.
-
-- [[Habilidades do Xu]]
-- [[Habilidades da Karine]]
-- [[Habilidades do Miguel]]
-
-## Itens
-
-Objetos comuns da vida dos gatos se tornam ferramentas de exploração.
-
--  [[Varinha]]
+| Tipo | O que é | Obrigatório? |
+|---|---|---|
+| 📷 Fotografias | Memórias importantes; restaurá-las avança a história | Sim |
+| 👻 Ecos | Lembranças pequenas do cotidiano | Não |
+| 🧸 Homenagens | Memórias de outras pessoas, expostas no museu | Não |
 
 ---
 
-# ⚔️ Combate
+## 🎒 Gameplay
 
-O combate utiliza as características únicas de cada gato.
+O jogador explora diferentes áreas utilizando habilidades obtidas através das memórias dos gatos. Cada gato ensina novas formas de interagir com o mundo, e objetos comuns da vida deles se tornam ferramentas de exploração.
 
-- Xu → foco ofensivo.
-- Karine → proteção e sobrevivência.
-- Miguel → estratégias e controle do campo.
+- [[Combate]] · [[Exploração]] · [[Puzzle]]
 
-[[Combate]]
+### Itens e habilidades
+
+[[Varinha]] · [[Almofada]] · [[Caixa de papelão]] · [[Novelo de lã]] · [[Peixinho]] · [[Paninho]] · [[Planador]] · [[Luva de remover pelos]] · [[Visão no escuro]] · [[Esgueirar-se]] · [[Bote]]
 
 ---
 
-# 🎨 Direção Artística
-
-## Estilo
+## 🎨 Direção artística
 
 - Metroidvania 2D.
 - Arte inspirada em jogos como Hollow Knight e Ori.
 - Ambientes fantásticos baseados em objetos e memórias do cotidiano.
 
-## Referências
-
-[[Referências Visuais]]
-
-[[Tilesets]]
+Veja as [[Referências artísticas]].
 
 ---
 
-# 📝 Desenvolvimento
+## 📝 Desenvolvimento
 
-## Documentação
-
-- [[Roadmap]]
-- [[Lista de Tarefas]]
-- [[Decisões de Design]]
-- [[Ideias Futuras]]
-
----
-
-# 💭 Frase do Projeto
-
-> "Algumas lembranças nunca desaparecem. Elas apenas esperam para serem encontradas."
+> [!todo] Notas a criar
+> Roadmap · Lista de tarefas · Decisões de design · Ideias futuras

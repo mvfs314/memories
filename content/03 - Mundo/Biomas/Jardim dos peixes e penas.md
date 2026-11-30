@@ -1,6 +1,10 @@
 ---
 title: 🐟 Jardim dos peixes e penas
 ---
+> [!info] Bioma 5 de 16 na ordem da história
+> ⬅️ Anterior: [[Centro de distribuição de Sonhos]]  
+> ➡️ Próximo: [[Arquipélago dos Novelos]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -13,11 +17,12 @@ O bioma é inspirado nas brincadeiras dos gatos com varinhas de brinquedo, espec
 
 Mágica, colorida e aconchegante, com uma sensação constante de descoberta.
 
-O contraste entre a maciez da lã, a fluidez da água suspensa e os perigos pontiagudos de agulhas, alfinetes e tesouras cria um ambiente fantástico e curioso.
-
-As regiões superiores são mais iluminadas e acolhedoras, enquanto as áreas aquáticas ficam progressivamente mais profundas, silenciosas e escuras.
-
-Apesar da presença de regiões escuras e do perigo de ficar sem ar, o bioma não deve transmitir terror ou tristeza. A sensação predominante é de aventura e encantamento, como se o jogador estivesse explorando um mundo impossível construído a partir de objetos cotidianos.
+> [!warning]- Texto repetido do [[Arquipélago dos Novelos]] (revisar)
+> O contraste entre a maciez da lã, a fluidez da água suspensa e os perigos pontiagudos de agulhas, alfinetes e tesouras cria um ambiente fantástico e curioso.
+>
+> As regiões superiores são mais iluminadas e acolhedoras, enquanto as áreas aquáticas ficam progressivamente mais profundas, silenciosas e escuras.
+>
+> Apesar da presença de regiões escuras e do perigo de ficar sem ar, o bioma não deve transmitir terror ou tristeza. A sensação predominante é de aventura e encantamento, como se o jogador estivesse explorando um mundo impossível construído a partir de objetos cotidianos.
 
 ---
 
@@ -33,11 +38,13 @@ Apesar da presença de regiões escuras e do perigo de ficar sem ar, o bioma nã
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 
@@ -69,8 +76,9 @@ A definir.
 
 A definir.
 
-
 ### Habilidades
+
+A definir.
 
 **Necessárias:**
 - Movimentação básica
@@ -114,6 +122,7 @@ Novos caminhos podem ser acessados ao retornar a áreas anteriores após adquiri
 A definir.
 ### Interações
 
+A definir.
 
 ---
 
@@ -137,12 +146,15 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
@@ -154,4 +166,3 @@ A definir.
 ## 🎵 Referências Sonoras
 
 A definir.
-

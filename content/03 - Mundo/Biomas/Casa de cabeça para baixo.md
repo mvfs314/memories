@@ -1,6 +1,10 @@
 ---
 title: 🙃 Casa de cabeça para baixo
 ---
+> [!info] Bioma 8 de 16 na ordem da história
+> ⬅️ Anterior: [[Labirinto da Procura]]  
+> ➡️ Próximo: [[Reino das Caixas de Papelão]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -50,11 +54,13 @@ A casa deve parecer uma grande brincadeira construída a partir de uma lembranç
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 
@@ -105,14 +111,18 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 
 - [[Varinha]]
 
-
 **Obtidas:**
 
 - [[Varinha]]
+
+> [!question] Revisar
+> A [[Varinha]] também aparece como introduzida no [[Quintal onde tudo começou]]. Ela é necessária e obtida aqui ao mesmo tempo?
 
 ---
 
@@ -168,7 +178,7 @@ A Casa de Cabeça para Baixo deixa para trás uma nova possibilidade de explora�
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -176,9 +186,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -202,18 +214,21 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/Casa/Casa1.png]]![[_Imagens/Casa/Casa2.png]]![[_Imagens/Casa/Casa3.png]]![[_Imagens/Casa/Casa4.png]]!!</span>
+<span class="simple-carousel">![[_Imagens/Casa/Casa1.png]]![[_Imagens/Casa/Casa2.png]]![[_Imagens/Casa/Casa3.png]]![[_Imagens/Casa/Casa4.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

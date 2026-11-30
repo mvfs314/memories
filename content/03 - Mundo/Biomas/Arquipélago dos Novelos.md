@@ -1,6 +1,10 @@
 ---
 title: 🏝️ Arquipélago dos Novelos
 ---
+> [!info] Bioma 6 de 16 na ordem da história
+> ⬅️ Anterior: [[Jardim dos peixes e penas]]  
+> ➡️ Próximo: [[Labirinto da Procura]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -37,12 +41,13 @@ Apesar da presença de regiões escuras e do perigo de ficar sem ar, o bioma nã
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
 
+A definir.
 
 ---
 
@@ -84,8 +89,9 @@ A definir.
 
 A definir.
 
-
 ### Habilidades
+
+A definir.
 
 **Necessárias:**
 - Movimentação básica
@@ -125,9 +131,11 @@ Novos caminhos podem ser acessados ao retornar a áreas anteriores após adquiri
 
 ### Gatos presentes    
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -151,12 +159,15 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
@@ -168,4 +179,3 @@ A definir.
 ## 🎵 Referências Sonoras
 
 A definir.
-

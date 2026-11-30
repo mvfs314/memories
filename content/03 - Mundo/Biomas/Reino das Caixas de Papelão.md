@@ -1,6 +1,10 @@
 ---
 title: 📦 Reino das Caixas de Papelão
 ---
+> [!info] Bioma 9 de 16 na ordem da história
+> ⬅️ Anterior: [[Casa de cabeça para baixo]]  
+> ➡️ Próximo: [[Mar da Neblina]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -37,11 +41,13 @@ O bioma deve transmitir a sensação de explorar um verdadeiro reino medieval, m
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 
@@ -81,14 +87,15 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 
-A definir
-
+A definir.
 
 **Obtidas:**
 
-A definir
+A definir.
 
 ---
 
@@ -122,9 +129,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -148,21 +157,23 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas3.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas4.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas5.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas6.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas7.png]]!</span>
+<span class="simple-carousel">![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas3.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas4.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas5.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas6.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas7.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras
 
 A definir.
-

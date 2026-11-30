@@ -1,6 +1,10 @@
 ---
 title: 🪜 Labirinto da procura
 ---
+> [!info] Bioma 7 de 16 na ordem da história
+> ⬅️ Anterior: [[Arquipélago dos Novelos]]  
+> ➡️ Próximo: [[Casa de cabeça para baixo]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -41,11 +45,13 @@ No final, a complexidade desaparece e o ambiente retorna à simplicidade, criand
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 ## 🎮 Mecânicas
@@ -90,14 +96,15 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 
-A definir
-
+A definir.
 
 **Obtidas:**
 
-A definir
+A definir.
 
 ---
 
@@ -141,7 +148,7 @@ A descoberta recupera a memória associada àquele momento.
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -149,9 +156,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -175,12 +184,15 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 

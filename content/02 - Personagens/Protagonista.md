@@ -69,5 +69,3 @@ As fotografias representam momentos marcantes de sua vida com os gatos, enquanto
 Todos os biomas são construídos a partir das lembranças do protagonista.
 
 Cada ambiente reúne diferentes memórias relacionadas entre si. Ao longo da exploração, o jogador encontra ecos e, ao restaurar a fotografia principal do bioma, recupera uma das lembranças mais importantes daquela parte da história.
-
----

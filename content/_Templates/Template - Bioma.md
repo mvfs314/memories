@@ -4,6 +4,10 @@
 > **Fotografia:** [[Fotografia - ]]  
 > **Eco:** [[Eco - ]]
 
+> [!info] Bioma X de 16 na ordem da história
+> ⬅️ Anterior: [[ ]]  
+> ➡️ Próximo: [[ ]]
+
 ---
 
 ## 🌎 O Bioma
@@ -26,7 +30,7 @@
 
 **Saída:** [[ ]]
 
-## **Conexões internas:**
+**Conexões internas:**
 
 ---
 
@@ -46,9 +50,9 @@
 
 ### Habilidades
 
-## **Necessárias:**
+**Necessárias:**
 
-## **Obtidas:**
+**Obtidas:**
 
 ---
 
@@ -96,7 +100,7 @@
 - [[Fotografia - ]]
     
 
-### 👁️ Ecos
+### 👻 Ecos
 
 - [[Eco - ]]
     

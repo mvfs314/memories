@@ -1,9 +1,16 @@
 ---
 title: 👒 Festa junina
 ---
+> [!info] Bioma 11 de 16 na ordem da história
+> ⬅️ Anterior: [[Mar da Neblina]]  
+> ➡️ Próximo: [[Vale dos sopros]]
+
 ## 🌿 O Bioma
 
 ### Conceito
+
+> [!question] Revisar
+> O texto ainda usa o nome antigo **Praça da Festa Eterna**. Manter como nome da praça ou trocar por Festa junina?
 
 A Praça da Festa Eterna é uma enorme Festa Junina criada a partir de uma lembrança feliz do protagonista com [[Karine]].
 
@@ -13,7 +20,7 @@ Bandeirinhas atravessam o céu, barracas formam caminhos e plataformas, brinqued
 
 A praça funciona como uma grande festa transformada pela imaginação infantil: reconhecível como uma Festa Junina brasileira, mas exagerada e impossível em sua escala.
 
-O bioma apresenta uma das memórias mais alegres do protagonista e funciona como um contraste com regiões mais silenciosas ou sombrias de [[Memories]].
+O bioma apresenta uma das memórias mais alegres do protagonista e funciona como um contraste com regiões mais silenciosas ou sombrias de Memories.
 
 Ao final do bioma, o jogador recupera a fotografia associada à lembrança da Festa Junina.
 
@@ -50,11 +57,13 @@ A Festa Junina deve parecer genuinamente viva e divertida, como uma lembrança q
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 
@@ -98,10 +107,11 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 
 A definir.
-
 
 **Obtidas:**
 
@@ -153,7 +163,7 @@ O caminho para a próxima região é liberado, permitindo que o jogador continue
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -161,9 +171,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -187,17 +199,19 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
 ## 🎨 Referências Visuais
-
 
 ---
 ## 🎵 Referências Sonoras

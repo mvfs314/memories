@@ -43,10 +43,12 @@ Brinquedo favorito de Xu.
 
 ---
 
-## Ataque especial 
+## Ataque especial
 
 - 7 vidas: cria 6 cópias que atacam ao mesmo tempo
-- > **TODO:**  mais um
+
+> [!todo] A fazer
+> Mais um ataque especial.
 
 ---
 
@@ -70,4 +72,9 @@ Brinquedo favorito de Xu.
 
 ## Biomas relacionados
 
-> **TODO:** confirmar todos os biomas ligados a Xu.
+Já citados nas notas dos biomas:
+
+- [[Quintal onde tudo começou]]
+
+> [!todo] A fazer
+> Confirmar todos os biomas ligados a Xu.

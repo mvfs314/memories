@@ -1,6 +1,10 @@
 ---
 title: ❤️ Onde o amor criou raízes
 ---
+> [!info] Bioma 14 de 16 na ordem da história
+> ⬅️ Anterior: [[Limiar das janelas]]  
+> ➡️ Próximo: [[Árvore final]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -49,11 +53,13 @@ A árvore não aparece em nenhum momento da região. Apenas suas raízes são vi
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 ## 🎮 Mecânicas
@@ -97,13 +103,14 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 - [[Paninho]]
 
-
 **Obtidas:**
 
-A definir
+A definir.
 
 ---
 
@@ -143,7 +150,7 @@ Ele obtém a última fotografia, compreendendo que, embora os gatos tenham parti
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -151,9 +158,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -177,18 +186,21 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/OndeAmor/OndeAmor1.png]]![[_Imagens/OndeAmor/OndeAmor2.png]]![[_Imagens/OndeAmor/OndeAmor3.png]]!!</span>
+<span class="simple-carousel">![[_Imagens/OndeAmor/OndeAmor1.png]]![[_Imagens/OndeAmor/OndeAmor2.png]]![[_Imagens/OndeAmor/OndeAmor3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

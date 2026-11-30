@@ -1,6 +1,10 @@
 ---
 title: 🪟 Limiar das janelas
 ---
+> [!info] Bioma 13 de 16 na ordem da história
+> ⬅️ Anterior: [[Vale dos sopros]]  
+> ➡️ Próximo: [[Onde o amor criou raízes]]
+
 ## 🌿 O Bioma
 
 ### Conceito
@@ -41,11 +45,13 @@ O final deve transmitir calma, reforçando a importância de um momento simples 
 
 ### Conexões
 
-**Entrada:** 
+**Entrada:** A definir.
 
-**Saída:** 
+**Saída:** A definir.
 
-## **Conexões internas**
+**Conexões internas:**
+
+A definir.
 
 ---
 ## 🎮 Mecânicas
@@ -85,13 +91,14 @@ A definir.
 
 ### Habilidades
 
+A definir.
+
 **Necessárias:**
 - [[Paninho]]
 
-
 **Obtidas:**
 
-A definir
+A definir.
 
 ---
 
@@ -129,7 +136,7 @@ A memória daquele momento é então recuperada.
 
 ### Backtracking
 
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
+O bioma pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
 
 ---
 
@@ -137,9 +144,11 @@ O reino pode possuir áreas que se tornam acessíveis posteriormente através de
 
 ### Gatos presentes
 
+A definir.
 
 ### Interações
 
+A definir.
 
 ---
 
@@ -163,12 +172,15 @@ A definir.
 
 ### 📸 Fotografias
 
+A definir.
 
 ### 👻 Ecos
 
+A definir.
 
 ### 🧸 Homenagens
 
+A definir.
 
 ---
 

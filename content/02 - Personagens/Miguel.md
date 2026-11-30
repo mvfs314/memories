@@ -40,18 +40,21 @@ Suas memórias também representam a importância dos pequenos momentos comparti
 
 ## Item
 
-[[Almofada]]
+[[Caixa de papelão]]
 
-Objeto associado a Karine e à ideia de conforto e proteção.
+Objeto associado a Miguel, que gostava de brincar com caixas de papelão.
 
-Serve como base para as habilidades defensivas adquiridas pelo protagonista.
+> [!todo] A fazer
+> Descrever como a caixa vira base para as habilidades de estratégia e exploração (este trecho estava com o texto da Almofada, da Karine).
 
 ---
 
-## Ataque especial 
+## Ataque especial
 
-- Gato de Schröndiger: se esconde em uma caixa e pode lançar um hit kill ou fazer nada.
-- > **TODO:**  mais um
+- Gato de Schrödinger: se esconde em uma caixa e pode lançar um hit kill ou fazer nada.
+
+> [!todo] A fazer
+> Mais um ataque especial.
 
 ---
 
@@ -67,7 +70,7 @@ Serve como base para as habilidades defensivas adquiridas pelo protagonista.
 - Deitado na cadeira querendo puxar o fio do novelo;
 - Brincando na caixa com a [[Karine]];
 - Fugindo do banho com a ajuda da [[Karine]];
--  **TODO:** mar de neblina;
+- Mar da Neblina *(a detalhar)*;
 - Dentro da caixa de papelão;
 - Olhando através da janela;
 - Último carinho.
@@ -76,4 +79,10 @@ Serve como base para as habilidades defensivas adquiridas pelo protagonista.
 
 ## Biomas relacionados
 
-> **TODO:** confirmar todos os biomas ligados a Miguel.
+Já citados nas notas dos biomas:
+
+- [[Centro de distribuição de Sonhos]]
+- [[Casa de cabeça para baixo]]
+
+> [!todo] A fazer
+> Confirmar todos os biomas ligados a Miguel.

@@ -1,6 +1,9 @@
 ---
 title: 🖼️ O lugar onde o tempo guarda as memórias
 ---
+> [!info] Bioma central · 16 de 16
+> Fica fora da sequência: acessível desde o início da jornada; liga-se à região da [[Cidade das Portas fechadas]].
+
 ## 🌿 O Bioma
 
 ### Conceito

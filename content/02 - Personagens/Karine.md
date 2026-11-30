@@ -45,10 +45,12 @@ Serve como base para as habilidades defensivas adquiridas pelo protagonista.
 
 ---
 
-## Ataque especial 
+## Ataque especial
 
 - Território: se esfrega em coisas para marcar território (aumenta defesa do protagonista)
-- > **TODO:**  mais um
+
+> [!todo] A fazer
+> Mais um ataque especial.
 
 ---
 
@@ -73,4 +75,12 @@ Serve como base para as habilidades defensivas adquiridas pelo protagonista.
 
 ## Biomas relacionados
 
-> **TODO:** confirmar todos os biomas ligados a Karine.
+Já citados nas notas dos biomas:
+
+- [[Cidade das Portas fechadas]]
+- [[Labirinto da Procura]]
+- [[Casa de cabeça para baixo]]
+- [[Festa junina]]
+
+> [!todo] A fazer
+> Confirmar todos os biomas ligados a Karine.

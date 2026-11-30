@@ -20,6 +20,14 @@
 
 ---
 
+## Ataque especial
+
+---
+
+## Idles prolongadas
+
+---
+
 ## Habilidades
 
 ---
