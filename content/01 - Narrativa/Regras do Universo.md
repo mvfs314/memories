@@ -13,6 +13,7 @@ Definir as regras que governam o mundo de Memories para manter consistência nar
 - Não é um sonho comum nem um universo paralelo.
 - Cada local existe porque alguma lembrança deu origem a ele.
 - As lembranças podem estar distorcidas pelo tempo, mas nunca inventam acontecimentos.
+- É um mundo só; a passagem de um bioma a outro segue as regras de [[Transições|Transições entre biomas]].
 
 ---
 
@@ -54,6 +55,7 @@ Definir as regras que governam o mundo de Memories para manter consistência nar
 
 - O protagonista não morre definitivamente;
 - Falhar representa perder momentaneamente a clareza da lembrança.
+- Quando o protagonista cai, o gato vem buscá-lo (ver [[Morte]]).
 
 ---
 
@@ -71,3 +73,4 @@ Definir as regras que governam o mundo de Memories para manter consistência nar
 - A última fotografia revela a morte dos gatos;
 - O objetivo nunca foi encontrá-los;
 - O verdadeiro objetivo era aprender a viver com a ausência deles.
+- Depois da revelação, aparece o [[Album da partida|Álbum da partida]].
