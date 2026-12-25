@@ -165,7 +165,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/MardaNeblina/MardaNeblina1.png]]![[_Imagens/MardaNeblina/MardaNeblina2.png]]![[_Imagens/MardaNeblina/MardaNeblina3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

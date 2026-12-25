@@ -53,7 +53,6 @@ Fim da jornada.
 
 ## 🎨 Referências visuais
 
-![[_Imagens/Árvore1.png]]
 
 ---
 

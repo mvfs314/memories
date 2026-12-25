@@ -53,7 +53,6 @@ Os gatos estão primeiramente com o [[Protagonista]] e saem correndo desta regi�
 
 ## 🎨 Referências visuais
 
-![[_Imagens/Quarto/Quarto1.png]]
 
 ---
 

@@ -56,7 +56,6 @@ A definir.
 
 ## 🎨 Referências visuais
 
-<span class="simple-carousel">![[_Imagens/Quintal/Quintal1.png]]![[_Imagens/Quintal/Quintal2.png]]![[_Imagens/Quintal/Quintal3.png]]![[_Imagens/Quintal/Quintal4.png]]</span>
 
 ---
 ## 🎵 Referências sonoras

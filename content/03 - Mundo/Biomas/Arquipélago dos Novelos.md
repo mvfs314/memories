@@ -173,7 +173,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/ArquipélagodosNovelos/Arquipélago1.png]]![[_Imagens/ArquipélagodosNovelos/Arquipélago2.png]]![[_Imagens/ArquipélagodosNovelos/Arquipélago3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

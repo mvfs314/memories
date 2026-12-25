@@ -228,7 +228,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/Casa/Casa1.png]]![[_Imagens/Casa/Casa2.png]]![[_Imagens/Casa/Casa3.png]]![[_Imagens/Casa/Casa4.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras
