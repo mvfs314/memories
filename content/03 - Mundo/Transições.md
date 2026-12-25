@@ -1,5 +1,5 @@
 ---
-title: 🌊 Transições entre biomas
+title: 🧩 Transições entre biomas
 ---
 > [!abstract] Resumo
 > O mundo é a mente do protagonista e é **um mundo só**. As transições entre biomas fazem parte dele (o jogador anda por elas e elas aparecem no mapa), nunca são telas de carregamento. O tipo de transição depende da relação entre as duas memórias.
