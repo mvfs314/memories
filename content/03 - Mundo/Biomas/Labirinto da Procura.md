@@ -198,7 +198,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/LabirintoProcura/Labirinto1.png]]![[_Imagens/LabirintoProcura/Labirinto2.png]]![[_Imagens/LabirintoProcura/Labirinto3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

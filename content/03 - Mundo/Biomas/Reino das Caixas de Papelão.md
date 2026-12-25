@@ -171,7 +171,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas3.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas4.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas5.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas6.png]]![[_Imagens/ReinodasCaixasdePapelão/ReinoCaixas7.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

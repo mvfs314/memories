@@ -241,7 +241,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/OndeAmor/OndeAmor1.png]]![[_Imagens/OndeAmor/OndeAmor2.png]]![[_Imagens/OndeAmor/OndeAmor3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras

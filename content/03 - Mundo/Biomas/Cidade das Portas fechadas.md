@@ -53,7 +53,6 @@ A definir.
 
 ## 🎨 Referências visuais
 
-<span class="simple-carousel">![[_Imagens/CidadePortasFechadas/Cidade1.png]]![[_Imagens/CidadePortasFechadas/Cidade2.png]]![[_Imagens/CidadePortasFechadas/Cidade3.png]]</span>
 
 ---
 ## 🎵 Referências sonoras

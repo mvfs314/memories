@@ -53,7 +53,6 @@ A definir.
 
 ## 🎨 Referências visuais
 
-<span class="simple-carousel">![[_Imagens/CentroDistribuicao/Centro1.png]]![[_Imagens/CentroDistribuicao/Centro2.png]]![[_Imagens/CentroDistribuicao/Centro3.png]]![[_Imagens/CentroDistribuicao/Centro4.png]]</span>
 
 ---
 ## 🎵 Referências sonoras

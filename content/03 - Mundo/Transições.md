@@ -27,7 +27,6 @@ O tipo de transição comunica ao jogador, mesmo sem ele perceber, quais memóri
 - Visual: fragmentos de memória que se constroem; nas bordas, os fragmentos do bioma anterior e do próximo **se intercalam**, então a passagem não parece um corte.
 - Devem ser **curtas** (um respiro, não uma fase) e **aparecer no mapa**.
 
-![[Passagem neutra.png]]
 *Referência visual (não é a arte final).*
 
 ### 🌑 Corredor escuro

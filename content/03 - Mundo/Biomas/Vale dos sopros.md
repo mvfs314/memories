@@ -55,7 +55,6 @@ A definir.
 
 ## 🎨 Referências visuais
 
-<span class="simple-carousel">![[_Imagens/ValeSopro/Sopro1.png]]![[_Imagens/ValeSopro/Sopro2.png]]![[_Imagens/ValeSopro/Sopro3.png]]</span>
 
 ---
 ## 🎵 Referências sonoras

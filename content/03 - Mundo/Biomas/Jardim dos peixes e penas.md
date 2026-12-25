@@ -160,7 +160,6 @@ A definir.
 
 ## 🎨 Referências Visuais
 
-<span class="simple-carousel">![[_Imagens/JardimPeixesPenas/Jardim1.png]]![[_Imagens/JardimPeixesPenas/Jardim2.png]]![[_Imagens/JardimPeixesPenas/Jardim3.png]]</span>
 
 ---
 ## 🎵 Referências Sonoras
