@@ -13,3 +13,7 @@
 .markdown-source-view.mod-cm6 .HyperMD-header-3 {
   font-size: 1.15em;
 }
+
+/* Título da página: maior que as seções */
+.inline-title,
+.markdown-rendered h1 { font-size: 2.6em; }
