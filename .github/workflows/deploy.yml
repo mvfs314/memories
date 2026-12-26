@@ -46,7 +46,9 @@ jobs:
       - name: Install Quartz plugins
         run: npx quartz plugin install --from-config
       - name: Build Quartz
-        run: npx quartz build
+        run: |
+          python3 scripts/montar_site.py
+          npx quartz build -d publico
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

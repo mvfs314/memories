@@ -1,0 +1,4 @@
+# Páginas que aparecem no site, uma por linha (caminho dentro de content/).
+# A primeira é a página inicial do link. Sem nenhuma linha aqui, o site mostra tudo.
+# Os arquivos do GDD não são apagados.
+03 - Mundo/Biomas/Reino das Caixas de Papelão.md
