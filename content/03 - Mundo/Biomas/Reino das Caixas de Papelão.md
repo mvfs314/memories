@@ -57,7 +57,7 @@ Do topo se vê o horizonte, com outros biomas que o jogador talvez ainda não te
 
 ### Templo
 
-A cidadela também tem um templo. Há um vitral com Karine, Miguel e Xu, que pode ficar nele ou no castelo.
+Ainda não é certo que a cidadela tenha um templo. Há um vitral com Karine, Miguel e Xu, que pode ficar no templo, se ele existir, ou no castelo.
 
 ### Fundos do castelo
 
