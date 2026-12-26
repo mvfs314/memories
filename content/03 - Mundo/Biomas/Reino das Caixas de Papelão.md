@@ -5,228 +5,94 @@ title: 📦 Reino das Caixas de Papelão
 > ⬅️ Anterior: [[Casa de cabeça para baixo]]  
 > ➡️ Próximo: [[Mar da Neblina]]
 
-## 🌿 O Bioma
+## A ideia
 
-### Conceito
+Um reino medieval feito de caixas de papelão, com muralha, cidadela, praça e um grande castelo no centro. A fantasia não substitui o papelão: ela nasce dele, como numa brincadeira. Os gatos se sentem reis e rainhas ali.
 
-Um reino medieval completo construído inteiramente com caixas de papelão.
+O reino é um segredo do mundo dos gatos, que o protagonista descobre. Na vida real, quando um gato brinca ou dorme numa caixa de papelão, é levado para lá, e sai quando para de brincar. Isso vale para qualquer gato, do vizinho ao de um desconhecido em outra cidade. Por isso há gatos entrando e saindo o tempo todo. É um ponto de encontro deles, não um hub do jogo.
 
-A brincadeira com caixas é transformada pela imaginação em um verdadeiro reino, com portão de entrada, muralhas, cidadela, torres e um grande castelo no centro.
+O clima é divertido e risonho. Filhotes, gatos grandes e gatos gordos brincam, amassam caixas e entram nelas para se sentirem protegidos. Não há inimigos.
 
-É um reino escondido dentro de uma caixa de papelão pequena, que fica na [[Casa de cabeça para baixo]]. Por dentro ele é enorme, um mundo totalmente diferente, como quando Alice cai na toca do coelho.
+## Visual
 
-É um segredo do mundo dos gatos, que o protagonista descobre. Na vida real, quando um gato brinca ou dorme numa caixa de papelão, é levado para este reino. Quando para de brincar, sai. Vale para o gato do vizinho e para o gato de um desconhecido em outra cidade. Os gatos entram e saem o tempo todo, e o jogador vê isso acontecer. É um ponto de encontro dos gatos, não um hub do jogo.
+É uma cidadela medieval vista como uma cidade viva. A princípio, paredes e objetos remetem a papelão. Falta testar se fica bonito ou carregado demais, a ponto de confundir parede com objeto.
 
-Ali os gatos se sentem reis e rainhas: alegres, protegidos e à vontade com tudo o que existe no reino.
+Karine, Miguel e Xu têm cada um o seu brasão e o seu estandarte.
 
-A fantasia não substitui o papelão — ela nasce dele. O jogador entra pelo grande portão e pode explorar a cidadela, as muralhas e as torres antes de chegar ao castelo central.
+As referências são Zelda: Ocarina of Time (castelo e Templo do Tempo), Mondstadt, de Genshin (lojinhas e estátua), e Alice no País das Maravilhas.
 
-O castelo é o principal ponto do bioma e possui diferentes ambientes e níveis exploráveis.
+## Lugares
 
-### Atmosfera
+### Entrada do reino
 
-Aventureira, lúdica e imaginativa.
+Uma caixa de papelão pequena, dentro da [[Casa de cabeça para baixo]], leva ao reino. Por dentro ele é enorme, um mundo totalmente diferente, como quando Alice cai na toca do coelho.
 
-O bioma deve transmitir a sensação de explorar um verdadeiro reino medieval, mas construído de forma improvisada e criativa durante uma brincadeira.
+### Portão e ponte levadiça
 
-É um lugar vivo e divertido, para rir: filhotes, gatos grandes e gatos gordos brincando, amassando caixas e entrando nelas para se sentirem protegidos. Na praça em frente ao castelo há gatos dançando e vendendo coisas.
+Dois gatinhos vestidos de soldados medievais guardam o portão, com lanças. A ponte levadiça é de papelão e só baixa quando um gato gordo senta no contrapeso.
 
----
+### Praça
 
-## 🗺️ Estrutura do Mundo
+Fica em frente ao castelo. Tem gatos dançando e vendendo coisas, e uma estátua, que pode ser uma caixa de papelão ou um gato em cima de uma caixa.
 
-### Áreas
+### Minimercado
 
-- Portão do reino
-- Muralhas
-- Torres de vigia
-- Casas e ruas
-- Praça central
-- Castelo
-- Torres do Castelo
-- Salão principal
-- Masmorras
-- Quartos escondidos
-- Templo
-- Minimercado
-- Ruas de ofícios
-- Bosque e riacho nos fundos do castelo
+Lojinhas que vendem mapa, itens, vida e outras coisas usáveis no jogo. Os itens ainda não foram definidos.
 
-### Detalhes das áreas
+### Ruas
 
-| Área | O que tem |
-| --- | --- |
-| Portão do reino | Dois gatinhos vestidos de soldados medievais, com lanças |
-| Ponte levadiça | Feita de papelão. Só baixa quando um gato gordo senta no contrapeso |
-| Praça central | Gatos dançando e vendendo. Uma estátua, que pode ser uma caixa de papelão ou um gato em cima de uma caixa |
-| Minimercado | Lojinhas que vendem mapa, itens, vida e outras coisas usáveis no jogo, como em Zelda e em Mondstadt (Genshin). Itens ainda a definir |
-| Ruas de ofícios | Como as das antigas corporações: a rua do arranhador, a da soneca |
-| Torre alta | Do topo se vê o horizonte, com outros biomas que o jogador talvez ainda não tenha visitado |
-| Torre do sino | O sino anuncia a feira e faz os gatos aparecerem na praça |
-| Castelo ou templo | Vitral com Karine, Miguel e Xu. Falta decidir em qual dos dois fica |
+Casas e ruas de ofícios, como nas antigas corporações: a rua do arranhador, a rua da soneca.
 
-Brasões e estandartes: um para Karine, um para Miguel e um para Xu.
+### Muralhas e torres
 
-Algumas partes do reino estão quebradas e meio escuras, lembrando o céu falso de Teyvat.
+A muralha cerca a cidadela e tem torres de vigia. O sino de uma torre anuncia a feira e faz os gatos aparecerem na praça.
 
-### Conexões
+### Torre alta
 
-**Entrada:** uma caixa de papelão pequena dentro da [[Casa de cabeça para baixo]].
+Do topo se vê o horizonte, com outros biomas que o jogador talvez ainda não tenha visitado. Dentro dessa torre, algumas partes estão quebradas e meio escuras, lembrando o céu falso de Teyvat. Isso acontece só nela.
 
-**Saída:**
+### Castelo
 
-- [[Labirinto da Procura]]: o labirinto do castelo, com masmorras e quartos escondidos, leva o jogador para lá de forma natural.
-- [[Arquipélago dos Novelos]]: transição com quebra, sem ser orgânica.
+É o principal lugar do bioma e funciona como um labirinto. Tem vários níveis, salão principal, torres, masmorras e quartos escondidos.
 
-**Passagem para o Arquipélago:** nos fundos do castelo há um bosque que chega a um riacho. A água vem do fundo do oceano, onde fica o arquipélago. O reino vai acabando e entra um corredor de transição. Como tudo acontece dentro da mente, o oceano não deságua por inteiro: forma uma espécie de cachoeira, segurada por um teto ou parede invisível, e ninguém se afoga. Referência: o trecho perto do fim de Alice no País das Maravilhas, em que ela sai do castelo, corre em círculo numa praia e a tela escurece por um instante.
+### Templo
 
-**Conexões internas:**
+A cidadela também tem um templo. Há um vitral com Karine, Miguel e Xu, que pode ficar nele ou no castelo.
 
-Caixas de papelão ligam salas do castelo (ver Puzzles).
+### Fundos do castelo
 
----
+Há um bosque que chega a um riacho. A água vem do fundo do oceano, onde fica o Arquipélago dos Novelos.
 
-## 🎮 Mecânicas
+## Como se joga
 
-### Exploração
+O foco é explorar e resolver puzzles. O jogador percorre as ruas, sobe nas muralhas, atravessa torres e entra no castelo. Há caminhos alternativos em alturas diferentes, abismos, passagens estreitas e caminhos bloqueados, alguns liberados só por habilidades obtidas depois.
 
-A exploração acontece por diferentes níveis do reino.
+### Salas ligadas por caixas
 
-O jogador percorre as ruas da cidadela, sobe pelas muralhas, atravessa torres e explora o interior do castelo.
+No castelo, o jogador entra numa caixa e sai em outra sala. Precisa ativar um dispositivo que libera outra caixa, voltar e ir para outra. A ideia é que ele se sinta meio perdido num mesmo lugar.
 
-A estrutura vertical permite caminhos alternativos e áreas que podem ser descobertas durante a exploração.
+### Caixa como peça
 
-A exploração das estruturas de papelão é o principal elemento de gameplay.
+Um corredor de papelão tem um buraco no meio. O jogador leva a [[Caixa de papelão]] até ali, ela completa o corredor e funciona como um trilho. Há também puzzles com caixas do próprio cenário.
 
-Caixas empilhadas, abertas ou modificadas pela brincadeira formam plataformas, paredes, passagens, torres e outros elementos do cenário.
+### Chefe
 
-### Obstáculos
+Ainda em dúvida, porque o bioma não tem inimigos. Se houver um, pode ser um dragão.
 
-- Estruturas bloqueando caminhos
-- Abismos entre construções
-- Passagens estreitas
-- Áreas verticais
-- Caminhos que exigem habilidades específicas
+## Personagens
 
-### Puzzles
+Além dos muitos gatos brincando, há os soldados do portão, vendedores e dançarinos na praça, um gatinho bobo da corte e um gato rei ou rainha. Os monarcas podem ser Karine, Miguel e Xu, o que ainda não foi decidido. Pode haver uma homenagem a Bastet, deusa egípcia com cara de gato.
 
-O bioma é focado em puzzles e exploração. O castelo funciona como um labirinto.
+Há skins de rei, com coroa e capa de veludo, ganhas com uma pequena missão ou sem missão.
 
-- **Salas ligadas por caixas:** o jogador entra numa caixa e sai em outra sala. Precisa ativar um dispositivo que libera outra caixa, voltar, ir para outra. A ideia é ficar meio perdido num mesmo lugar.
-- **Caixa como peça:** um corredor de papelão tem um buraco no meio. O jogador leva a [[Caixa de papelão]] até ali, ela completa o corredor e funciona como um trilho.
-- **Caixas do cenário:** também há puzzles com caixas que fazem parte do cenário.
-- **Ponte levadiça:** depende do gato gordo no contrapeso.
+## Para onde se vai
 
-### Inimigos
+### Labirinto da Procura
 
-O bioma não tem inimigos.
+As masmorras e os quartos escondidos do castelo levam o jogador para o [[Labirinto da Procura]] de forma natural.
 
-**Chefe:** em dúvida. Se houver, uma possibilidade é um dragão.
+### Arquipélago dos Novelos
 
-### Encontros especiais
+A passagem para o [[Arquipélago dos Novelos]] é uma quebra, sem ser orgânica. O reino vai acabando nos fundos do castelo e entra um corredor de transição até o fundo do oceano. Como tudo acontece dentro da mente, o oceano não deságua por inteiro: forma uma espécie de cachoeira, segurada por um teto ou parede invisível, e ninguém se afoga.
 
-A definir.
-
-### Habilidades
-
-A definir.
-
-**Necessárias:**
-
-A definir.
-
-**Obtidas:**
-
-A definir.
-
----
-
-## 📈 Progressão
-
-### Início
-
-O jogador encontra o grande portão de entrada do reino e começa a explorar a cidadela.
-
-### Desenvolvimento
-
-A exploração se expande da cidadela para as muralhas, torres e diferentes áreas do reino.
-
-O castelo, localizado no centro, torna-se progressivamente o principal objetivo visual da exploração.
-
-### Clímax
-
-A chegada e exploração do grande castelo.
-
-### Conclusão
-
-A definir.
-
-### Backtracking
-
-O reino pode possuir áreas que se tornam acessíveis posteriormente através de novas habilidades.
-
----
-
-## 🐈 Gatos
-
-### Gatos presentes
-
-Muitos gatos: filhotes, grandes e gordos.
-
-### Interações
-
-- Brincar com caixas, amassá-las e se esconder dentro delas.
-- Skins: coroa e capa de veludo de rei, ganhas com uma pequena missão ou sem missão.
-
----
-
-## 👤 NPCs
-
-### NPCs presentes
-
-- Dois gatinhos soldados no portão
-- Gatinho bobo da corte
-- Gato rei ou rainha (os três gatos como monarcas é uma opção, ainda não decidida)
-- Gatos vendedores e dançarinos na praça
-
-Possível homenagem a Bastet, deusa egípcia com cara de gato.
-
-### Participação
-
-A definir.
-
-### Interações
-
-A definir.
-
----
-
-## 🎒 Coletáveis
-
-### 📸 Fotografias
-
-A definir.
-
-### 👻 Ecos
-
-A definir.
-
-### 🧸 Homenagens
-
-A definir.
-
----
-
-## 🎨 Referências Visuais
-
-- Cidadela medieval: muralha em volta, castelo no centro, praça na frente e templo.
-- A princípio, paredes e objetos remetem a papelão. Falta testar se fica bonito ou carregado demais, a ponto de confundir parede com objeto.
-- Zelda: Ocarina of Time (castelo e Templo do Tempo).
-- Mondstadt (Genshin): lojinhas e estátua.
-- Alice no País das Maravilhas: entrada no reino e passagem para o arquipélago.
-
-
----
-## 🎵 Referências Sonoras
-
-A definir.
+A referência é o trecho perto do fim de Alice no País das Maravilhas, em que ela sai do castelo, corre em círculo numa praia e tudo escurece por um instante.
