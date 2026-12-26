@@ -53,7 +53,7 @@ Do topo se vê o horizonte, com outros biomas que o jogador talvez ainda não te
 
 ### Castelo
 
-É o principal lugar do bioma e funciona como um labirinto. Tem vários níveis, salão principal, torres, masmorras e quartos escondidos.
+É o principal lugar do bioma e funciona como um labirinto. Tem vários níveis, salão principal, torres, masmorras e quartos escondidos. O jogador o vê de longe desde que entra pelo portão, e chegar a ele é o clímax do bioma.
 
 ### Templo
 
