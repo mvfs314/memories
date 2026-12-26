@@ -10,6 +10,8 @@ title: 📦 Caixa de papelão
 
 Estratégia e exploração.
 
+Também serve como peça de quebra-cabeça. Exemplo: um corredor de papelão com um buraco no meio. O jogador leva a caixa até ali, ela completa o corredor e funciona como um trilho.
+
 ---
 
 ## 💭 Memória ligada
