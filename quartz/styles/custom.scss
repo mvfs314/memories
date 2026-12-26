@@ -2,3 +2,13 @@
 
 // put your custom CSS here!
 .breadcrumb-container { margin-bottom: 2rem; } 
+
+/* Títulos: a seção (h2) se destaca do item (h3) */
+article h2 {
+  font-size: 1.9rem;
+  color: var(--secondary);
+  border-bottom: 2px solid var(--secondary);
+  padding-bottom: 0.25rem;
+  margin-top: 2.5rem;
+}
+article h3 { font-size: 1.15rem; }

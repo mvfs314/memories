@@ -1,0 +1,15 @@
+/* Seção (##): grande, colorida e com linha embaixo */
+.markdown-rendered h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 1.9em;
+  color: var(--text-accent);
+  border-bottom: 2px solid var(--text-accent);
+  padding-bottom: 0.25em;
+}
+.markdown-rendered h2 { margin-top: 2em; }
+
+/* Item dentro da seção (###): menor */
+.markdown-rendered h3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 1.15em;
+}
