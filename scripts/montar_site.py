@@ -16,7 +16,6 @@ if not paginas:
     raise SystemExit
 
 destino.mkdir()
-inicial = Path(paginas[0]).stem
 liberadas = {Path(p).stem for p in paginas}
 
 
@@ -24,8 +23,6 @@ def ajustar_link(m):
     alvo, apelido = m.group(1), m.group(2)
     nome = alvo.split("#")[0].strip()
     texto = apelido or nome
-    if nome == inicial:
-        return f"[[index|{texto}]]"
     # link para página ainda não liberada vira texto comum
     return m.group(0) if nome in liberadas else texto
 
@@ -39,6 +36,11 @@ for i, caminho in enumerate(paginas):
             shutil.copy(arquivo, copia)
             liberadas.add(anexo.strip())
     texto = re.sub(r"(?<!!)\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", ajustar_link, texto)
-    saida = destino / ("index.md" if i == 0 else caminho)
+    # no menu, as pastas começam em "Biomas", sem "03 - Mundo"
+    saida = destino / caminho.removeprefix("03 - Mundo/")
     saida.parent.mkdir(parents=True, exist_ok=True)
     saida.write_text(texto, encoding="utf-8")
+    if i == 0:
+        # o link abre nesta página; "unlisted" evita que ela apareça duas vezes
+        (destino / "index.md").write_text(
+            texto.replace("---\n", "---\nunlisted: true\n", 1), encoding="utf-8")
